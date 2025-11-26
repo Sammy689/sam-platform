@@ -1,0 +1,125 @@
+@font-face{
+    font-family: 'Inter';
+    src: url(/social-links-profile-main/assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+body{
+    font-family: 'Inter';
+    display: grid;
+    place-items: center;
+    background-color: hsl(0, 0%, 8%);
+}
+.whole-page {
+    background-color: hsl(0, 0%, 12%);
+    width: 400px;
+    height: 800px;
+    border: solid hsl(0, 0%, 12%) 30px;
+    margin: 50px;
+    border-radius: 20px;
+}
+.profile-name{
+    display: grid;
+    place-items: center;
+    align-items: center;
+    font-family: 'Inter';
+}
+.profile-name h1{
+    color: hsl(0, 0%, 100%);
+}
+img{
+    border-radius: 360px;
+}
+.profile-location{
+    display: grid;
+    text-align: center;
+    color: hsl(75, 94%, 57%);
+    font-family: 'Inter';
+}
+span{
+    font-weight: bold;
+}
+.profile-description{
+    display: grid;
+    text-align: center;
+    color: hsla(0, 5%, 87%, 1.00);
+    font-family: 'Inter';
+}
+.social-link1 a{
+    display: grid;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 20px;
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 10px;
+    font-family: 'Inter';
+    text-decoration: none;
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+}
+.social-link3 a{
+    display: grid;
+    font-family: 'Inter';
+    text-align: center;
+    margin-top: 2px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 20px;
+    text-decoration: none;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(0, 0%, 20%);
+    border-radius: 10px;
+    font-weight: 700;
+}
+.social-link4 a{
+    display: grid;
+    text-align: center;
+    margin-top: 2px;
+    font-family: 'Inter';
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 20px;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 20%);
+    text-decoration: none;
+    font-weight: 700;
+    color: hsl(0, 0%, 100%);
+}
+.social-link2 a{
+    display: grid;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-family: 'Inter';
+    border: 20px;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    font-weight: 700
+}
+.social-link5 a{
+    display: grid;
+    font-family: 'Inter';
+    text-align: center;
+    margin-top: 2px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border: 20px;
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: hsl(0, 0%, 100%);
+    text-decoration: none;
+    font-weight: 700;
+}
+.attribution{
+    font-size: 11px;
+    font-family: 'Inter';
+    text-align: center;
+    color: hsl(0, 0%, 100%);
+    margin-top: 60px;
+    
+    padding: 10px;
+}
+.attribution a{
+    color: hsl(228, 45%, 44%);
+}
